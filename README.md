@@ -332,8 +332,3 @@ npm test
 Specify your preferred license (e.g., MIT). Also respect the dataset license from Kaggle — the CSVs may have their own terms.
 
 ---
-
-If you'd like, I can:
-- Generate a ready-to-run Docker Compose example for Postgres + app.
-- Create import scripts (Python) tailored to the exact Kaggle dataset you used — tell me the CSV filenames and sample columns.
-- Produce a CONTRIBUTING.md describing the PR and review workflow your team used.
