@@ -1,3 +1,5 @@
+<p><img src="docs/portfolio-banner.svg" width="100%" alt="Movie Database Project — project notes in Ethan Chang's portfolio visual style"></p>
+
 # Movie Database
 **Python · PostgreSQL · SQL · Command-line application**
 
